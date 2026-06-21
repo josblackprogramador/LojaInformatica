@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Forms\Clientes\FrmClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Devolucoes\FrmDevolucoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FrmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Garantias\FrmGarantias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Produtos\FrmProdutos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Relatorios\FrmRelatorios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Reparacoes\FrmReparacoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Vendas\FrmVendas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
