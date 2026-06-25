@@ -36,3 +36,5 @@ C:\Users\Dell\source\repos\LojaInformatica\obj\Debug\net8.0-windows\LojaInformat
 C:\Users\Dell\source\repos\LojaInformatica\obj\Debug\net8.0-windows\LojaInformatica.Forms.Relatorios.FrmRelatorios.resources
 C:\Users\Dell\source\repos\LojaInformatica\obj\Debug\net8.0-windows\LojaInformatica.Forms.Reparacoes.FrmReparacoes.resources
 C:\Users\Dell\source\repos\LojaInformatica\obj\Debug\net8.0-windows\LojaInformatica.Forms.Vendas.FrmVendas.resources
+C:\Users\Dell\source\repos\LojaInformatica\obj\Debug\net8.0-windows\LojaInformatica.sourcelink.json
+C:\Users\Dell\source\repos\LojaInformatica\obj\Debug\net8.0-windows\LojaInformatica.Forms.Frm_Login.resources

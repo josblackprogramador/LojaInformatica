@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|c:\\users\\dell\\source\\repos\\lojainformatica\\forms\\devolucoes\\frmdevolucoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|solutionrelative:forms\\devolucoes\\frmdevolucoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|c:\\users\\dell\\source\\repos\\lojainformatica\\forms\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|solutionrelative:forms\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|c:\\users\\dell\\source\\repos\\lojainformatica\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|solutionrelative:forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|c:\\users\\dell\\source\\repos\\lojainformatica\\forms\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|solutionrelative:forms\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|c:\\users\\dell\\source\\repos\\lojainformatica\\forms\\devolucoes\\frmdevolucoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|solutionrelative:forms\\devolucoes\\frmdevolucoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|c:\\users\\dell\\source\\repos\\lojainformatica\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDBC3564-0012-4064-9F44-C7BA5051B31D}|LojaInformatica.csproj|solutionrelative:forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,44 +22,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FrmMenu.cs",
-              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\FrmMenu.cs",
-              "RelativeDocumentMoniker": "Forms\\FrmMenu.cs",
-              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\FrmMenu.cs",
-              "RelativeToolTip": "Forms\\FrmMenu.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Frm_Login.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Frm_Login.cs",
+              "RelativeDocumentMoniker": "Forms\\Frm_Login.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Frm_Login.cs*",
+              "RelativeToolTip": "Forms\\Frm_Login.cs*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T18:34:02.892Z",
+              "WhenOpened": "2026-06-25T17:50:39.097Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FrmDevolucoes.cs",
-              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Devolucoes\\FrmDevolucoes.cs",
-              "RelativeDocumentMoniker": "Forms\\Devolucoes\\FrmDevolucoes.cs",
-              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Devolucoes\\FrmDevolucoes.cs",
-              "RelativeToolTip": "Forms\\Devolucoes\\FrmDevolucoes.cs",
-              "ViewState": "AgIAAEgAAADQmpmZmZkJwGgAAAABAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Frm_Login.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Frm_Login.cs",
+              "RelativeDocumentMoniker": "Forms\\Frm_Login.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Frm_Login.cs [Projeto]*",
+              "RelativeToolTip": "Forms\\Frm_Login.cs [Projeto]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T18:33:03.691Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T17:50:33.599Z",
+              "EditorCaption": " [Projeto]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FrmDevolucoes.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Devolucoes\\FrmDevolucoes.cs",
-              "RelativeDocumentMoniker": "Forms\\Devolucoes\\FrmDevolucoes.cs",
-              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\Devolucoes\\FrmDevolucoes.cs [Projeto]",
-              "RelativeToolTip": "Forms\\Devolucoes\\FrmDevolucoes.cs [Projeto]",
+              "Title": "FrmMenu.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\LojaInformatica\\Forms\\FrmMenu.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmMenu.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T16:49:17.05Z",
+              "WhenOpened": "2026-06-25T17:39:27.216Z",
               "EditorCaption": " [Projeto]"
             }
           ]

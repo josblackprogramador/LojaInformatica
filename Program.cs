@@ -1,3 +1,5 @@
+using LojaInformatica.Forms;
+
 namespace LojaInformatica
 {
     internal static class Program
@@ -11,7 +13,7 @@ namespace LojaInformatica
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new LojaInformatica.Forms.FrmMenu());
+            Application.Run(new Frm_Login());
         }
     }
 }
